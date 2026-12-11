@@ -14,7 +14,7 @@ Each of these will be reflected in the path to the MMIF file created under those
 swt-detection/v8.6/d41d8cd98f00b204e9800998ecf8427e
 ```
 
-See the [data/storage-example](https://github.com/clamsproject/mmif-storage/tree/v0.2.0.rc3/data/storage-example) directory for a small example storage directory which contains two files that were processed by two CLAMS apps.
+See the [data/storage-example](https://github.com/clamsproject/mmif-storage/tree/v0.2.2/src/mmif_storage/data/storage-example) directory for a small example storage directory which contains two files that were processed by two CLAMS apps.
 
 
 ## Python API
