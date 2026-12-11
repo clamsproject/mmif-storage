@@ -41,7 +41,7 @@ def parse_arguments() -> argparse.Namespace:
     return argparser.parse_args(sys.argv[1:])
 
 
-def create_storage_example(target_dir=None):
+def create_storage_example(target_dir: Path|str = None):
     """Create a directory with the storage example in src/mmif_storage/data. This
     is intended for other tools like those in mmif-storage-api and clamshack so
     they can quickly build an example for experimenting or testing, without having
